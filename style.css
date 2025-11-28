@@ -15,8 +15,8 @@ a {
 h1 {
     border: white;
     border-style: groove;
-    margin-left: 1000px;
-    margin-right: 1000px;
+    margin-left: 10%;
+    margin-right: 10%;
     margin-top: 50px;
 }
 h2 {
